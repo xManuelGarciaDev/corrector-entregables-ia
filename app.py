@@ -35,6 +35,8 @@ with st.sidebar:
         ).strip()
         if api_key_final:
             st.success("✅ API Key cargada correctamente.")
+        else:
+            st.link_button("🔑 Conseguir API Key gratis en Google AI Studio", "https://aistudio.google.com/apikey")
 
     st.divider()
     st.markdown("**Límites de seguridad activos:**")
