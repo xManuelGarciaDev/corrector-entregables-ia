@@ -33,6 +33,8 @@ with st.sidebar:
             type="password",
             help="Consíguela gratis en aistudio.google.com"
         ).strip()
+        if api_key_final:
+            st.success("✅ API Key cargada correctamente.")
 
     st.divider()
     st.markdown("**Límites de seguridad activos:**")
